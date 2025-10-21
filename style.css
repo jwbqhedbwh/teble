@@ -1,0 +1,68 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  color: #444;
+}
+
+thead {
+  background-color: #9aad9a; /* Jadval sarlavhasining fon rangi */
+  color: white;
+  text-align: left;
+  font-weight: 400;
+  font-size: 14px;
+  padding: 12px;
+}
+
+th, td {
+  padding: 15px 20px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+.product-img {
+  width: 50px;
+  height: auto;
+}
+
+.checkbox-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.quantity-input {
+  width: 40px;
+  padding: 5px 10px;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.delete-icon {
+  color: #e57373;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 18px;
+  text-align: center;
+}
+
+.product-desc {
+  font-size: 12px;
+  color: #b5b5b5;
+  margin-top: 4px;
+}
+
+.price, .total {
+  font-weight: 600;
+}

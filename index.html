@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Shopping Cart</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    margin: 20px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  thead {
+    background-color: #9aa996;
+    color: white;
+  }
+  thead th {
+    padding: 15px 10px;
+    font-weight: normal;
+  }
+  tbody tr {
+    border-bottom: 1px solid #eee
+  }
+  tbody tr:hover {
+    background-color: #f9f9f9;
+  }
+  tbody td {
+    padding: 15px 10px;
+    vertical-align: middle;
+  }
+  .checkbox-cell {
+    width: 40px;
+    text-align: center;
+  }
+  .product-img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-right: 15px;
+  }
+  .product-info {
+    display: flex;
+    align-items: center;
+  }
+  .product-text {
+    display: flex;
+    flex-direction: column;
+  }
+  .product-name {
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .product-desc {
+    font-size: 12px;
+    color: #a0a0a0;
+  }
+  .price, .total {
+    font-weight: 600;
+  }
+  input[type=number] {
+    width: 50px;
+    padding: 5px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+  }
+  .remove {
+    color: #e57373;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 18px;
+    text-align: center;
+    width: 20px;
+  }
+  .remove:hover {
+    color: #b71c1c;
+  }
+</style>
+</head>
+<body>
+
+<table>
+  <thead>
+    <tr>
+      <th class="checkbox-cell"><input type="checkbox" /></th>
+      <th>Product</th>
+      <th>Price</th>
+      <th>Quantity</th>
+      <th>Total</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="checkbox-cell"><input type="checkbox" checked /></td>
+      <td>
+        <div class="product-info">
+          <img src="https://i.imgur.com/DFD2s3X.png" alt="Sneakers Shoes 2020 For Men" class="product-img" />
+          <div class="product-text">
+            <div class="product-name">Sneakers Shoes 2020 For Men</div>
+            <div class="product-desc">Fugiat voluptates quasi nemo, ipsa perferendis</div>
+          </div>
+        </div>
+      </td>
+      <td class="price">$44.99</td>
+      <td><input type="number" value="2" min="1" /></td>
+      <td class="total">$89.98</td>
+      <td class="remove">×</td>
+    </tr>
+    <tr>
+      <td class="checkbox-cell"><input type="checkbox" /></td>
+      <td>
+        <div class="product-info">
+          <img src="https://i.imgur.com/jvMvvM7.png" alt="Sneakers Shoes 2020 For Men" class="product-img" />
+          <div class="product-text">
+            <div class="product-name">Sneakers Shoes 2020 For Men</div>
+            <div class="product-desc">Fugiat voluptates quasi nemo, ipsa perferendis</div>
+          </div>
+        </div>
+      </td>
+      <td class="price">$30.99</td>
+      <td><input type="number" value="1" min="1" /></td>
+      <td class="total">$30.99</td>
+      <td class="remove">×</td>
+    </tr>
+    <tr>
+      <td class="checkbox-cell"><input type="checkbox" /></td>
+      <td>
+        <div class="product-info">
+          <img src="https://i.imgur.com/MVAlKxr.png" alt="Sneakers Shoes 2020 For Men" class="product-img" />
+          <div class="product-text">
+            <div class="product-name">Sneakers Shoes 2020 For Men</div>
+            <div class="product-desc">Fugiat voluptates quasi nemo, ipsa perferendis</div>
+          </div>
+        </div>
+      </td>
+      <td class="price">$35.50</td>
+      <td><input type="number" value="1" min="1" /></td>
+      <td class="total">$35.50</td>
+      <td class="remove">×</td>
+    </tr>
+    <tr>
+      <td class="checkbox-cell"><input type="checkbox" /></td>
+      <td>
+        <div class="product-info">
+          <img src="https://i.imgur.com/yR7XGcM.png" alt="Sneakers Shoes 2020 For Men" class="product-img" />
+          <div class="product-text">
+            <div class="product-name">Sneakers Shoes 2020 For Men</div>
+            <div class="product-desc">Fugiat voluptates quasi nemo, ipsa perferendis</div>
+          </div>
+        </div>
+      </td>
+      <td class="price">$76.99</td>
+      <td><input type="number" value="1" min="1" /></td>
+      <td class="total">$76.99</td>
+      <td class="remove">×</td>
+    </tr>
+    <tr>
+      <td class="checkbox-cell"><input type="checkbox" /></td>
+      <td>
+        <div class="product-info">
+          <img src="https://i.imgur.com/DFD2s3X.png" alt="Sneakers Shoes 2020 For Men" class="product-img" />
+          <div class="product-text">
+            <div class="product-name">Sneakers Shoes 2020 For Men</div>
+            <div class="product-desc">Fugiat voluptates quasi nemo, ipsa perferendis</div>
+          </div>
+        </div>
+      </td>
+      <td class="price">$40.00</td>
+      <td><input type="number" value="1" min="1" /></td>
+      <td class="total">$40.00</td>
+      <td class="remove">×</td>
+    </tr>
+  </tbody>
+</table>
